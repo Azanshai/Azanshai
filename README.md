@@ -1,134 +1,64 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg" /><img width="100%" src="./hero-light.svg" alt="Shaikh Azan, full-stack developer in Karachi. An animated chat asks what Azan builds, and the bot answers with its sources." /></picture>
 
-<img width="100%" src="./banner.svg" alt="Shaikh Azan, full-stack developer building AI chatbots and web platforms. Karachi, Pakistan." />
-
-<p>
-  <a href="https://www.linkedin.com/in/sheikh-azan-002005439/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:sazan1351@gmail.com"><img src="https://img.shields.io/badge/Email-ff5a36?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Azanshai/Portfolio"><img src="https://img.shields.io/badge/Portfolio%20code-171d28?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio code" /></a>
+<p align="center">
+<a href="mailto:sazan1351@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./btn-email-dark.svg" /><img height="42" src="./btn-email-light.svg" alt="Email me" /></picture></a>
+<a href="https://www.linkedin.com/in/sheikh-azan-002005439/"><picture><source media="(prefers-color-scheme: dark)" srcset="./btn-linkedin-dark.svg" /><img height="42" src="./btn-linkedin-light.svg" alt="LinkedIn" /></picture></a>
+<a href="https://github.com/Azanshai/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./btn-portfolio-dark.svg" /><img height="42" src="./btn-portfolio-light.svg" alt="Portfolio code" /></picture></a>
 </p>
 
-</div>
+I came into software through testing. I started at **Alkhair Institute of Technology** as a QA intern, and now I work there as a full-stack developer. I still look for the way something breaks before I call it done.
 
-## Hi, I'm Azan 👋
+<br />
 
-I'm a full-stack developer in Karachi. Most of my work right now is an **AI chatbot platform**: it reads a website and its documents, then answers visitors only from that content and shows its sources.
+## From a website to an answer you can check
 
-- 🏢 Full-stack developer at **Alkhair Institute of Technology**, where I started as a **QA intern**
-- 🤖 Working on **retrieval-based chat**, web scraping, embeddable widgets and WhatsApp integration
-- 🧩 **Next.js + TypeScript** on the front end, **FastAPI, Django and Node.js** behind it
-- 🧪 QA habits stayed with me: I write tests and look for the edge cases first
-- 🎓 Advanced Diploma in Software Engineering, **Aptech** (2022 – 2025)
-- 💬 Ask me about **grounded chatbots, scraping, multi-tenant apps, role-based access**
+<picture><source media="(prefers-color-scheme: dark)" srcset="./pipeline-dark.svg" /><img width="100%" src="./pipeline-light.svg" alt="Website, crawl, index, ask, cited answer" /></picture>
 
----
+My main work is a private AI chatbot platform. Give it a website and it reads the pages and documents, then answers visitors from that content only.
 
-## 🚀 Featured Work
+**Reading:** full-site crawls, page-by-page refresh, document uploads with virus scanning<br />
+**Answering:** search tuned to each site, scope checks, cited sources, backup AI providers<br />
+**Reaching people:** an embeddable website widget, WhatsApp and a REST API<br />
+**Keeping it safe:** invites, two-step admin sign-in, lockouts, usage tracking and health checks
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br />
 
-### 🤖 AI Website Chatbot Platform
-`Private · professional work`
+## Also built
 
-Turns a website and its documents into a chatbot that cites its sources, and says so when it has no answer.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./school-dark.svg" /><img align="right" width="38%" src="./school-light.svg" alt="Attendance grid filling in" /></picture>
 
-**What I work on:** scraping and live re-sync, search and answer quality, the site widget, WhatsApp, website audits, sign-in security and the operations dashboard.
+### School management platform
 
-`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Qdrant` `Redis` `Docker`
+One product, many organizations, each with its own campuses. I worked on role-based permissions, attendance and holidays, report cards, result sheets and bulk uploads.
 
-</td>
-<td width="50%" valign="top">
+Next.js, Django, PostgreSQL. Private, professional work.
 
-### 🏫 School Management Platform
-`Private · professional work`
+<br clear="both" />
 
-A multi-organization product for campuses, attendance, results and staff.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./event-dark.svg" /><img align="right" width="38%" src="./event-light.svg" alt="Event website switching between English and Roman Urdu" /></picture>
 
-**What I worked on:** role-based permissions, attendance and holiday logic, report cards and result sheets, bulk uploads and tenant-safe lookups.
+### Event planner website
 
-`Next.js` `TypeScript` `Django` `PostgreSQL`
+A site in English and Roman Urdu with a 3D hero. The owner edits pages, uploads media and answers inquiries from a private dashboard, and the database is backed up every day.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Next.js, Three.js, SQLite. Private.
 
-### 💍 Event Planner Website
-`Private`
+<br clear="both" />
 
-A bilingual (English and Roman Urdu) site with a 3D hero, plus a dashboard where the owner edits pages, uploads media and answers inquiries.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./layers-dark.svg" /><img align="right" width="38%" src="./layers-light.svg" alt="Three glass layers floating apart" /></picture>
 
-**Includes:** unit and end-to-end tests, CI checks and daily database backups.
+### [3D portfolio](https://github.com/Azanshai/Portfolio)
 
-`Next.js` `React` `TypeScript` `Tailwind` `Three.js` `SQLite`
+My own site: a Three.js scene, a command menu and a small terminal. All of the content sits in one typed file.
 
-</td>
-<td width="50%" valign="top">
+Next.js, TypeScript, Three.js. Public, so have a look at the code.
 
-### 🎨 3D Developer Portfolio
-[`Code`](https://github.com/Azanshai/Portfolio) · `Public`
+<br clear="both" />
 
-My own portfolio, with a Three.js scene, a command menu and a small terminal. All content lives in one typed file, so it is easy to update.
+## What I reach for
 
-`Next.js` `React` `TypeScript` `Three.js`
+<picture><source media="(prefers-color-scheme: dark)" srcset="./stack-dark.svg" /><img width="100%" src="./stack-light.svg" alt="Next.js, React, TypeScript, Tailwind CSS, Three.js, FastAPI, Django, Node.js, Express, PostgreSQL, MongoDB, Redis, Qdrant, Docker, GitHub Actions, Vercel, Playwright, Vitest" /></picture>
 
-</td>
-</tr>
-</table>
+<br />
 
----
-
-## 🔒 Behind the Private Repos
-
-Most of my code is in private repositories. This is what that work involves:
-
-| Area | What I build |
-| :--- | :--- |
-| **Grounded AI chat** | Hybrid search, scope checks, cited answers, provider fallbacks and usage tracking |
-| **Scraping & sync** | Full-site crawls, per-page refresh and re-scrapes that report what changed |
-| **Channels** | Embeddable website widget, WhatsApp webhook, REST API |
-| **Website audits** | SEO, security, trust and search visibility checks with suggested fixes |
-| **Accounts & access** | Invites, password reset, two-step admin sign-in, lockouts, role-based permissions |
-| **Quality** | Automated tests, dependency updates, load testing, health checks and metrics |
-
-<sub>The code stays private, but I'm happy to talk through the design and trade-offs.</sub>
-
----
-
-## 🛠 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,tailwind,threejs,html,css" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS, Three.js, HTML, CSS" />
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,nodejs,express,postgres,mongodb,redis" alt="Python, FastAPI, Django, Node.js, Express, PostgreSQL, MongoDB, Redis" />
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vitest" alt="Git, GitHub, GitHub Actions, Docker, Vercel, Vitest" />
-
-</div>
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<!-- Rebuilt twice a day by .github/workflows/snake.yml -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Azanshai/Azanshai/output/snake-dark.svg" />
-  <img width="98%" src="https://raw.githubusercontent.com/Azanshai/Azanshai/output/snake.svg" alt="Contribution graph animation" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-### Let's build something
-
-[LinkedIn](https://www.linkedin.com/in/sheikh-azan-002005439/) · [sazan1351@gmail.com](mailto:sazan1351@gmail.com)
-
-</div>
+Have a website that should answer its own questions? **[Write to me](mailto:sazan1351@gmail.com)** and tell me what people keep asking.
